@@ -20,9 +20,22 @@ body {
   width: 14.28%;
   padding: 10px;
   background-color: #0FF;
+  font-size: 2em;
+  font-weight: bold;
 }
 
-.column a {
+.footer_column {
+  float: left;
+  padding: 10px;
+  background-color: #0FF;
+  font-size: 1.5em;
+  font-weight: bold;
+  width: 25%;
+}
+
+.column a, 
+.footer_column a
+{
   float: none;
   color: black;
   padding: 16px;
@@ -31,7 +44,8 @@ body {
   text-align: center;
 }
 
-.column a:hover {
+.column a:hover,
+.footer_column a:hover {
   background-color: #327ba8;
 }
 </style>
@@ -41,39 +55,25 @@ body {
 <div class="menu"> 
     <div class="row">
 		<div class="column">
-          <h1>
 			<a href="https://sunquiz.netlify.app/19XX.html">19XX</a>
-		  </h1>
 		</div>
 		<div class="column">
-          <h1>
 			<a href="https://sunquiz.netlify.app/1970.html">1970</a>
-		  </h1>
 		</div>
         <div class="column">
-          <h1>
 			<a href="https://sunquiz.netlify.app/1980.html">1980</a>
-		  </h1>
 		</div>
 		<div class="column">
-          <h1>
 			<a href="https://sunquiz.netlify.app/1990.html">1990</a>
-		  </h1>
 		</div>
 		<div class="column">
-          <h1>
 			<a href="https://sunquiz.netlify.app/2000.html">2000</a>
-		  </h1>
 		</div>
 		<div class="column">
-          <h1>
 			<a href="https://sunquiz.netlify.app/2010.html">2010</a>
-		  </h1>
 		</div>
 		<div class="column">
-          <h1>
 			<a href="https://sunquiz.netlify.app/2020.html">2020</a>
-		  </h1>
 		</div>
 	</div>
 	
@@ -82,15 +82,11 @@ body {
 	</center>
 	
 	<div class="row">
-		<div class="column">
-		  <h2>
-			<a href="https://xx-musician.netlify.app?pack=2">Новый Год</a>
-		  </h2>
+		<div class="footer_column">
+			<a href="https://xx-musician.netlify.app?pack=2">Новый Год!</a>
 		</div>
-		<div class="column">
-		  <h2>
+		<div class="footer_column">
 			<a href="https://xx-musician.netlify.app?pack=1">Композиторы</a>
-		  </h2>
 		</div>
 	</div>
 
